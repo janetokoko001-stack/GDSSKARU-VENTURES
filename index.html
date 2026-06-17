@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>GDSSkaru Ventures</title>
+    <style>
+        /* Colorful & Fun Styling */
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            margin: 0;
+            padding: 0;
+            background: linear-gradient(135deg, #ffecd2 0%, #fcb69f 100%);
+            color: #4a4a4a;
+            text-align: center;
+        }
+
+        header {
+            background-color: #ff6b6b;
+            color: white;
+            padding: 40px 20px;
+            border-bottom: 5px solid #feca57;
+        }
+
+        header h1 {
+            margin: 0;
+            font-size: 3rem;
+            text-shadow: 2px 2px #ff9f43;
+        }
+
+        header p {
+            font-size: 1.2rem;
+            margin-top: 10px;
+            font-weight: bold;
+        }
+
+        .container {
+            max-width: 1000px;
+            margin: 40px auto;
+            padding: 0 20px;
+        }
+
+        .instructions {
+            background-color: #fff;
+            padding: 15px;
+            border-radius: 10px;
+            box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+            margin-bottom: 30px;
+            display: inline-block;
+            border-left: 5px solid #1dd1a1;
+        }
+
+        /* Product Grid */
+        .product-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+            gap: 25px;
+        }
+
+        /* Product Cards */
+        .product-card {
+            background-color: white;
+            border-radius: 20px;
+            padding: 25px;
+            box-shadow: 0 8px 15px rgba(0,0,0,0.1);
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+            text-decoration: none;
+            color: inherit;
+            display: flex;
+            flex-direction: column;
+            justify-content: space-between;
+            border: 3px solid transparent;
+        }
+
+        .product-card:hover {
+            transform: translateY(-10px);
+            box-shadow: 0 12px 20px rgba(0,0,0,0.15);
+        }
+
+        /* Custom Card Colors */
+        .yogurt { border-color: #ff9ff3; background-color: #fff5fd; }
+        .custard { border-color: #feca57; background-color: #fffdf0; }
+        .buns { border-color: #ff9f43; background-color: #fff9f2; }
+        .gruel { border-color: #54a0ff; background-color: #f0f7ff; }
+
+        .product-icon {
+            font-size: 4rem;
+            margin-bottom: 15px;
+        }
+
+        .product-card h3 {
+            margin: 10px 0;
+            font-size: 1.5rem;
+            color: #2d3436;
+        }
+
+        .product-card p {
+            font-size: 1rem;
+            color: #636e72;
+        }
+
+        .order-btn {
+            margin-top: 15px;
+            background-color: #25D366; /* WhatsApp Green */
+            color: white;
+            padding: 10px 15px;
+            border-radius: 50px;
+            font-weight: bold;
+            text-transform: uppercase;
+            font-size: 0.9rem;
+            letter-spacing: 1px;
+        }
+
+        footer {
+            margin-top: 60px;
+            padding: 20px;
+            background-color: #2d3436;
+            color: white;
+            font-size: 0.9rem;
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1>GDSSkaru Ventures</h1>
+        <p>Fresh, Delicious, and Sweet Treats Delivered to You!</p>
+    </header>
+
+    <div class="container">
+        <div class="instructions">
+            <h3>👉 Click on any delicious item below to place your order directly on WhatsApp!</h3>
+        </div>
+
+        <div class="product-grid">
+
+            <a href="https://wa.me/07013195215?text=Hello%20GDSSkaru%20Ventures!%20I%20want%20to%20order%20the%20Vanilla%20Flavoured%20Yogurt." class="product-card yogurt" target="_blank">
+                <div>
+                    <div class="product-icon">🥛</div>
+                    <h3>Vanilla Flavoured Yogurt</h3>
+                    <p>Creamy, smooth, and bursting with rich vanilla flavor.</p>
+                </div>
+                <div class="order-btn">Order via WhatsApp</div>
+            </a>
+
+            <a href="https://wa.me/?text=Hello%20GDSSkaru%20Ventures!%20I%20want%20to%20order%20the%20Vanilla%20Flavoured%20Custard." class="product-card custard" target="_blank">
+                <div>
+                    <div class="product-icon">🍮</div>
+                    <h3>Vanilla Flavoured Custard</h3>
+                    <p>Silky, warm, and comforting premium vanilla custard.</p>
+                </div>
+                <div class="order-btn">Order via WhatsApp</div>
+            </a>
+
+            <a href="https://wa.me/1234567890?text=Hello%20GDSSkaru%20Ventures!%20I%20want%20to%20order%20some%20Bread%20Buns." class="product-card buns" target="_blank">
+                <div>
+                    <div class="product-icon">🥯</div>
+                    <h3>Soft Bread Buns</h3>
+                    <p>Freshly baked, golden, and pillowy soft buns.</p>
+                </div>
+                <div class="order-btn">Order via WhatsApp</div>
+            </a>
+
+            <a href="https://wa.me/1234567890?text=Hello%20GDSSkaru%20Ventures!%20I%20want%20to%20order%20the%20Millet%20and%20Sorghum%20Gruel." class="product-card gruel" target="_blank">
+                <div>
+                    <div class="product-icon">🥣</div>
+                    <h3>Millet & Sorghum Gruel</h3>
+                    <p>Nutritious, traditional, and packed with wholesome energy.</p>
+                </div>
+                <div class="order-btn">Order via WhatsApp</div>
+            </a>
+
+        </div>
+    </div>
+
+    <footer>
+        <p>&copy; 2026 GDSSkaru Ventures. All Rights Reserved.</p>
+    </footer>
+</body>
+<html>
+</html>
+
+Each link is pre-written so that when a customer clicks it, it automatically types out which specific item they want to buy!
